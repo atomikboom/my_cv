@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Livello_1" data-name="Livello 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        mask: url(#mask);
+      }
+
+      .cls-3 {
+        mask: url(#mask-6-2);
+      }
+
+      .cls-4 {
+        mask: url(#mask-4-2);
+      }
+
+      .cls-5 {
+        mask: url(#mask-2-2);
+      }
+
+      .cls-6 {
+        fill: url(#Sfumatura_senza_nome_4-2);
+      }
+
+      .cls-6, .cls-7 {
+        fill-opacity: .8;
+      }
+
+      .cls-8 {
+        fill: #293272;
+      }
+
+      .cls-8, .cls-9 {
+        isolation: isolate;
+        opacity: .2;
+      }
+
+      .cls-10 {
+        mask: url(#mask-3);
+      }
+
+      .cls-11 {
+        mask: url(#mask-5);
+      }
+
+      .cls-12 {
+        mask: url(#mask-7);
+      }
+
+      .cls-13 {
+        mask: url(#mask-1);
+      }
+
+      .cls-14 {
+        fill: #517cbe;
+      }
+
+      .cls-15, .cls-9 {
+        fill: #fff;
+      }
+
+      .cls-16 {
+        fill: #57c2f0;
+      }
+
+      .cls-17 {
+        fill: url(#Sfumatura_senza_nome_6);
+      }
+
+      .cls-18 {
+        fill: url(#Sfumatura_senza_nome_5);
+      }
+
+      .cls-7 {
+        fill: url(#Sfumatura_senza_nome_4);
+      }
+    </style>
+    <mask id="mask" x="12.09" y="12.09" width="75.82" height="75.82" maskUnits="userSpaceOnUse">
+      <g id="mask-2">
+        <path id="path-1" class="cls-15" d="M83.45,46.6l-30.11-30.11c-1.86-1.86-4.87-1.86-6.73,0l-30.11,30.11c-1.86,1.86-1.86,4.87,0,6.73l30.11,30.11c1.86,1.86,4.87,1.86,6.73,0l30.11-30.11c1.86-1.86,1.86-4.87,0-6.73ZM49.97,57.9l-7.92-7.92,7.92-7.92,7.92,7.92-7.92,7.92Z"/>
+      </g>
+    </mask>
+    <mask id="mask-1" x="15.24" y="15.24" width="69.52" height="69.52" maskUnits="userSpaceOnUse">
+      <g id="mask-4">
+        <path id="path-3" class="cls-15" d="M83.37,46.64l-30.01-30.01c-1.86-1.86-4.86-1.86-6.71,0l-30.01,30.01c-1.86,1.86-1.86,4.86,0,6.71l30.01,30.01c1.86,1.86,4.86,1.86,6.71,0l30.01-30.01c1.86-1.86,1.86-4.86,0-6.71ZM50,57.9l-7.9-7.9,7.9-7.9,7.9,7.9-7.9,7.9Z"/>
+      </g>
+    </mask>
+    <mask id="mask-2-2" data-name="mask-2" x="15.24" y="15.24" width="69.52" height="69.52" maskUnits="userSpaceOnUse">
+      <g id="mask-6">
+        <path id="path-5" class="cls-15" d="M83.37,46.64l-30.01-30.01c-1.86-1.86-4.86-1.86-6.71,0l-30.01,30.01c-1.86,1.86-1.86,4.86,0,6.71l30.01,30.01c1.86,1.86,4.86,1.86,6.71,0l30.01-30.01c1.86-1.86,1.86-4.86,0-6.71ZM50,57.9l-7.9-7.9,7.9-7.9,7.9,7.9-7.9,7.9Z"/>
+      </g>
+    </mask>
+    <mask id="mask-3" x="15.24" y="15.24" width="69.52" height="69.52" maskUnits="userSpaceOnUse">
+      <g id="mask-8">
+        <path id="path-7" class="cls-15" d="M83.37,46.64l-30.01-30.01c-1.86-1.86-4.86-1.86-6.71,0l-30.01,30.01c-1.86,1.86-1.86,4.86,0,6.71l30.01,30.01c1.86,1.86,4.86,1.86,6.71,0l30.01-30.01c1.86-1.86,1.86-4.86,0-6.71ZM50,57.9l-7.9-7.9,7.9-7.9,7.9,7.9-7.9,7.9Z"/>
+      </g>
+    </mask>
+    <linearGradient id="Sfumatura_senza_nome_6" data-name="Sfumatura senza nome 6" x1="-118.18" y1="223.16" x2="-118.05" y2="223.01" gradientTransform="translate(12548.22 22069.59) scale(105.82 -98.6)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#293272" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#293272" stop-opacity=".02"/>
+    </linearGradient>
+    <mask id="mask-4-2" data-name="mask-4" x="15.24" y="15.24" width="69.52" height="69.52" maskUnits="userSpaceOnUse">
+      <g id="mask-8-2" data-name="mask-8">
+        <path id="path-7-2" data-name="path-7" class="cls-15" d="M83.37,46.64l-30.01-30.01c-1.86-1.86-4.86-1.86-6.71,0l-30.01,30.01c-1.86,1.86-1.86,4.86,0,6.71l30.01,30.01c1.86,1.86,4.86,1.86,6.71,0l30.01-30.01c1.86-1.86,1.86-4.86,0-6.71ZM50,57.9l-7.9-7.9,7.9-7.9,7.9,7.9-7.9,7.9Z"/>
+      </g>
+    </mask>
+    <linearGradient id="Sfumatura_senza_nome_5" data-name="Sfumatura senza nome 5" x1="-118.41" y1="221.35" x2="-118.27" y2="221.21" gradientTransform="translate(30249.01 56518.32) scale(255.19 -255.19)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="mask-5" x="12.09" y="12.09" width="75.82" height="75.82" maskUnits="userSpaceOnUse">
+      <g id="mask-8-3" data-name="mask-8">
+        <path id="path-7-3" data-name="path-7" class="cls-15" d="M74.4,37.68l-12.08-12.08c-6.8-6.8-17.84-6.8-24.64,0l-12.08,12.08c-6.8,6.8-6.8,17.84,0,24.64l12.08,12.08c6.8,6.8,17.84,6.8,24.64,0l12.08-12.08c6.8-6.8,6.8-17.84,0-24.64ZM50,57.9l-7.9-7.9,7.9-7.9,7.9,7.9-7.9,7.9Z"/>
+      </g>
+    </mask>
+    <mask id="mask-6-2" data-name="mask-6" x="15.24" y="15.24" width="69.52" height="69.52" maskUnits="userSpaceOnUse">
+      <g id="mask-8-4" data-name="mask-8">
+        <path id="path-7-4" data-name="path-7" class="cls-15" d="M83.37,46.64l-30.01-30.01c-1.86-1.86-4.86-1.86-6.71,0l-30.01,30.01c-1.86,1.86-1.86,4.86,0,6.71l30.01,30.01c1.86,1.86,4.86,1.86,6.71,0l30.01-30.01c1.86-1.86,1.86-4.86,0-6.71ZM50,57.9l-7.9-7.9,7.9-7.9,7.9,7.9-7.9,7.9Z"/>
+      </g>
+    </mask>
+    <linearGradient id="Sfumatura_senza_nome_4" data-name="Sfumatura senza nome 4" x1="-117.85" y1="223.91" x2="-117.81" y2="223.86" gradientTransform="translate(8899.91 16455.37) scale(75.15 -73.2)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#010101" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#d8d8d8" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="mask-7" x="15.24" y="15.24" width="69.52" height="69.52" maskUnits="userSpaceOnUse">
+      <g id="mask-8-5" data-name="mask-8">
+        <path id="path-7-5" data-name="path-7" class="cls-15" d="M83.37,46.64l-30.01-30.01c-1.86-1.86-4.86-1.86-6.71,0l-30.01,30.01c-1.86,1.86-1.86,4.86,0,6.71l30.01,30.01c1.86,1.86,4.86,1.86,6.71,0l30.01-30.01c1.86-1.86,1.86-4.86,0-6.71ZM50,57.9l-7.9-7.9,7.9-7.9,7.9,7.9-7.9,7.9Z"/>
+      </g>
+    </mask>
+    <linearGradient id="Sfumatura_senza_nome_4-2" data-name="Sfumatura senza nome 4" x1="-118.36" y1="222.81" x2="-118.3" y2="222.75" gradientTransform="translate(8952.32 16344.5) scale(75.15 -73.2)" xlink:href="#Sfumatura_senza_nome_4"/>
+  </defs>
+  <g class="cls-2">
+    <g>
+      <path class="cls-14" d="M83.37,46.64l-11.06-11.06-7.9-7.9-14.41,14.41,7.9,7.9-7.9,7.9-14.41,14.41,11.06,11.06c1.86,1.86,4.86,1.86,6.71,0l11.06-11.06,7.9-7.9,11.06-11.06c1.86-1.86,1.86-4.86,0-6.71Z"/>
+      <path class="cls-16" d="M64.41,27.69l-11.06-11.06c-1.86-1.86-4.86-1.86-6.71,0l-11.06,11.06-7.9,7.9-11.06,11.06c-1.86,1.86-1.86,4.86,0,6.71l11.06,11.06,7.9,7.9,14.41-14.41-7.9-7.9,7.9-7.9,14.41-14.41Z"/>
+      <g class="cls-13">
+        <path class="cls-9" d="M46.64,17.03c1.86-1.86,4.86-1.86,6.71,0l30.01,30.01c.87.87,1.34,2.01,1.38,3.16.04-1.26-.39-2.57-1.38-3.55l-30.01-30.01c-1.86-1.86-4.86-1.86-6.71,0l-30.01,30.01c-.99.99-1.42,2.29-1.38,3.55.04-1.15.51-2.29,1.38-3.16l30.01-30.01Z"/>
+      </g>
+      <g class="cls-5">
+        <path class="cls-8" d="M83.37,52.96l-30.01,30.01c-1.86,1.86-4.86,1.86-6.71,0l-30.01-30.01c-.87-.87-1.34-2.01-1.38-3.16-.04,1.26.39,2.57,1.38,3.55l30.01,30.01c1.86,1.86,4.86,1.86,6.71,0l30.01-30.01c.99-.99,1.42-2.25,1.38-3.55-.04,1.15-.51,2.29-1.38,3.16Z"/>
+      </g>
+      <g class="cls-10">
+        <path class="cls-17" d="M50,57.9l-14.41,14.41,11.06,11.06c1.86,1.86,4.86,1.86,6.71,0l11.06-11.06-14.41-14.41Z"/>
+      </g>
+      <g class="cls-4">
+        <path class="cls-18" d="M83.37,46.64l-30.01-30.01c-1.86-1.86-4.86-1.86-6.71,0l-30.01,30.01c-1.86,1.86-1.86,4.86,0,6.71l30.01,30.01c1.86,1.86,4.86,1.86,6.71,0l30.01-30.01c1.86-1.86,1.86-4.86,0-6.71ZM50,57.9l-7.9-7.9,7.9-7.9,7.9,7.9-7.9,7.9Z"/>
+      </g>
+      <g class="cls-11">
+        <rect class="cls-1" x="12.09" y="12.09" width="75.82" height="75.82"/>
+      </g>
+      <g class="cls-3">
+        <polygon class="cls-7" points="50.13 57.96 56.2 64.02 41.25 77.9 35.72 72.38 50.13 57.96"/>
+      </g>
+      <g class="cls-12">
+        <polygon class="cls-6" points="64.41 27.76 70.47 33.81 55.53 47.7 50 42.17 64.41 27.76"/>
+      </g>
+    </g>
+  </g>
+</svg>

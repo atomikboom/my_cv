@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Livello_1" data-name="Livello 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2aab63;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: #178f51;
+      }
+
+      .cls-3 {
+        fill: #127945;
+      }
+
+      .cls-4 {
+        fill: url(#Sfumatura_senza_nome_33);
+      }
+
+      .cls-5 {
+        fill: url(#Sfumatura_senza_nome_31);
+      }
+
+      .cls-6 {
+        fill: url(#Sfumatura_senza_nome_17);
+      }
+
+      .cls-7 {
+        fill: url(#Sfumatura_senza_nome_11);
+      }
+
+      .cls-8 {
+        fill: url(#Sfumatura_senza_nome_25);
+      }
+
+      .cls-9 {
+        fill: url(#Sfumatura_senza_nome_10);
+      }
+
+      .cls-10 {
+        fill: url(#Sfumatura_senza_nome_29);
+      }
+
+      .cls-11 {
+        fill: url(#Sfumatura_senza_nome_80);
+      }
+
+      .cls-12 {
+        fill: #69bc8b;
+      }
+
+      .cls-13 {
+        fill: #45b173;
+      }
+
+      .cls-14 {
+        fill: url(#Sfumatura_senza_nome_7);
+      }
+
+      .cls-15 {
+        fill: url(#Sfumatura_senza_nome_9);
+      }
+
+      .cls-16 {
+        fill: url(#Sfumatura_senza_nome_8);
+      }
+
+      .cls-17 {
+        fill: #1b4a2a;
+      }
+    </style>
+    <linearGradient id="Sfumatura_senza_nome_33" data-name="Sfumatura senza nome 33" x1="-2137.79" y1="3378.58" x2="-2960.09" y2="3809.45" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#169858"/>
+      <stop offset="1" stop-color="#0a7b47"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_31" data-name="Sfumatura senza nome 31" x1="-1144.87" y1="3361.78" x2="-1967.17" y2="3792.65" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#61b988"/>
+      <stop offset="1" stop-color="#20aa64"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_29" data-name="Sfumatura senza nome 29" x1="-2140.8" y1="2798.59" x2="-2957.07" y2="3233.57" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16884d"/>
+      <stop offset="1" stop-color="#0e6f3d"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_25" data-name="Sfumatura senza nome 25" x1="-1139.08" y1="2798.59" x2="-1955.35" y2="3233.57" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#57b67d"/>
+      <stop offset="1" stop-color="#1d9457"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_17" data-name="Sfumatura senza nome 17" x1="-2140.8" y1="2225.56" x2="-2957.07" y2="2660.54" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#164a2c"/>
+      <stop offset="1" stop-color="#113e26"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_11" data-name="Sfumatura senza nome 11" x1="-1139.07" y1="2225.56" x2="-1955.35" y2="2660.54" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#43b070"/>
+      <stop offset="1" stop-color="#1b7f4c"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_7" data-name="Sfumatura senza nome 7" x1="-1135.37" y1="1643.63" x2="-1959.05" y2="2073.53" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2d6f45"/>
+      <stop offset="1" stop-color="#1a4b2d"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_8" data-name="Sfumatura senza nome 8" x1="-2128.34" y1="1660.41" x2="-2952.02" y2="2090.32" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#184e30"/>
+      <stop offset="1" stop-color="#173c27"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_9" data-name="Sfumatura senza nome 9" x1="-2420.77" y1="2531.22" x2="-3691.69" y2="2922.28" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0c7d3d"/>
+      <stop offset="1" stop-color="#0e5026"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_10" data-name="Sfumatura senza nome 10" x1="-3721.1" y1="2726.75" x2="-2391.38" y2="2726.75" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4d9b6a"/>
+      <stop offset=".5" stop-color="#186d38"/>
+      <stop offset="1" stop-color="#2aaa60"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_80" data-name="Sfumatura senza nome 80" x1="-3370.62" y1="2728.4" x2="-2744.41" y2="2728.4" gradientTransform="translate(117.57 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c1cfcf"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <path class="cls-4" d="M59.51,17.05h-25.33c-1.69,0-3.07,1.38-3.07,3.07v13.6h0s28.4,0,28.4,0v-16.67Z"/>
+  <path class="cls-5" d="M87.91,33.72v-13.61c0-1.69-1.38-3.07-3.07-3.07h-25.33v16.67h28.4Z"/>
+  <polygon class="cls-12" points="59.51 33.26 59.56 33.26 87.91 33.26 87.91 33.72 59.56 33.72 59.51 33.72 59.51 33.26"/>
+  <polygon class="cls-1" points="31.12 33.26 59.51 33.26 59.51 33.72 31.12 33.72 31.12 33.26"/>
+  <polygon class="cls-10" points="59.51 33.57 31.12 33.57 31.12 49.97 31.12 49.97 59.51 49.97 59.51 33.57"/>
+  <polygon class="cls-8" points="87.91 49.97 87.91 49.91 87.91 33.57 59.56 33.57 59.51 33.57 59.51 49.97 59.54 49.97 87.91 49.97"/>
+  <polygon class="cls-13" points="59.51 49.5 59.54 49.5 87.91 49.5 87.91 49.97 59.54 49.97 59.51 49.97 59.51 49.5"/>
+  <polygon class="cls-2" points="31.12 49.5 59.51 49.5 59.51 49.97 31.12 49.97 31.12 49.5"/>
+  <polygon class="cls-6" points="59.51 49.81 31.12 49.81 31.12 66.21 31.12 66.21 59.51 66.21 59.51 49.81"/>
+  <polygon class="cls-7" points="87.91 66.21 87.91 66.15 87.91 49.81 59.54 49.81 59.51 49.81 59.51 66.21 59.53 66.21 87.91 66.21"/>
+  <polygon class="cls-3" points="59.51 65.74 59.53 65.74 87.91 65.74 87.91 66.21 59.53 66.21 59.51 66.21 59.51 65.74"/>
+  <polygon class="cls-17" points="31.12 65.74 59.51 65.74 59.51 66.21 31.12 66.21 31.12 65.74"/>
+  <path class="cls-14" d="M59.51,82.95h25.33c1.69,0,3.07-1.38,3.07-3.07v-13.67h-28.4v16.74Z"/>
+  <path class="cls-16" d="M34.19,82.95h25.33v-16.74h-28.4v13.67c0,1.69,1.38,3.07,3.07,3.07Z"/>
+  <path class="cls-15" d="M15.09,68.82h31.7c1.65,0,3-1.35,3-3v-31.7c0-1.65-1.35-3-3-3H15.09c-1.65,0-3,1.35-3,3v31.7c0,1.65,1.35,3,3,3Z"/>
+  <path class="cls-9" d="M15.09,68.82h31.7c1.65,0,3-1.35,3-3v-31.7c0-1.65-1.35-3-3-3h-.19c1.63,0,2.96,1.33,2.96,2.96v31.51c0,1.63-1.33,2.96-2.96,2.96H15.28c-1.63,0-2.96-1.33-2.96-2.96v-31.51c0-1.63,1.33-2.96,2.96-2.96h-.19c-1.65,0-3,1.35-3,3v31.7c0,1.65,1.35,3,3,3Z"/>
+  <polygon class="cls-11" points="22.55 40.08 27.39 40.08 30.98 47.46 35.08 40.08 39.56 40.08 33.62 49.89 39.78 59.76 35.16 59.76 30.98 52.09 26.79 59.76 22.02 59.76 28.49 49.89 22.55 40.08"/>
+</svg>

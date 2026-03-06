@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Livello_1" data-name="Livello 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Sfumatura_senza_nome_14);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: url(#Sfumatura_senza_nome_15);
+      }
+
+      .cls-3 {
+        fill: url(#Sfumatura_senza_nome_16);
+      }
+
+      .cls-4 {
+        fill: url(#Sfumatura_senza_nome_13);
+      }
+
+      .cls-5 {
+        fill: url(#Sfumatura_senza_nome_12);
+      }
+
+      .cls-6 {
+        fill: url(#Sfumatura_senza_nome_80);
+      }
+
+      .cls-7 {
+        fill: #f1855f;
+      }
+    </style>
+    <linearGradient id="Sfumatura_senza_nome_12" data-name="Sfumatura senza nome 12" x1="-5227.5" y1="2993.81" x2="-6329.62" y2="3332.93" gradientTransform="translate(234.17 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fccfa3"/>
+      <stop offset="1" stop-color="#db7653"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_13" data-name="Sfumatura senza nome 13" x1="-6338.29" y1="3131.36" x2="-7440.7" y2="3470.56" gradientTransform="translate(234.17 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e27954"/>
+      <stop offset="1" stop-color="#b05f3f"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_14" data-name="Sfumatura senza nome 14" x1="-5324.22" y1="1793.74" x2="-7074.37" y2="2870.75" gradientTransform="translate(234.17 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ed6a4d"/>
+      <stop offset="1" stop-color="#9c311b"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_15" data-name="Sfumatura senza nome 15" x1="-6508.74" y1="2526.38" x2="-7804.45" y2="2925.06" gradientTransform="translate(234.17 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b24124"/>
+      <stop offset="1" stop-color="#732919"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_16" data-name="Sfumatura senza nome 16" x1="-7834.42" y1="2725.72" x2="-6478.76" y2="2725.72" gradientTransform="translate(234.17 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b24024"/>
+      <stop offset=".5" stop-color="#8f311b"/>
+      <stop offset="1" stop-color="#5c2112"/>
+    </linearGradient>
+    <linearGradient id="Sfumatura_senza_nome_80" data-name="Sfumatura senza nome 80" x1="-7404.05" y1="2725.01" x2="-6871.57" y2="2725.01" gradientTransform="translate(234.17 127.26) scale(.03 -.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c1cfcf"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path class="cls-5" d="M55.22,17.35v32.69h32.69s0-.04,0-.05c-.03-18.03-14.65-32.63-32.68-32.63h0Z"/>
+    <path class="cls-4" d="M55.22,50.04V17.35c-18.05,0-32.68,14.63-32.69,32.68h0s32.69,0,32.69,0h0Z"/>
+    <path class="cls-1" d="M22.54,50.04h65.37c0,18.05-14.63,32.69-32.69,32.69s-32.69-14.63-32.69-32.69h0Z"/>
+    <polygon class="cls-7" points="22.54 49.88 22.64 49.88 55.15 49.88 55.15 17.27 55.3 17.27 55.3 49.88 87.91 49.88 87.91 50.04 55.3 50.04 55.15 50.04 22.64 50.04 22.54 50.04 22.54 49.88"/>
+  </g>
+  <g>
+    <path class="cls-2" d="M15.15,69.21h32.32c1.68,0,3.06-1.38,3.06-3.06v-32.32c0-1.68-1.38-3.06-3.06-3.06H15.15c-1.68,0-3.06,1.38-3.06,3.06v32.32c0,1.68,1.38,3.06,3.06,3.06Z"/>
+    <path class="cls-3" d="M47.46,69.21H15.15c-1.68,0-3.06-1.38-3.06-3.06v-32.32c0-1.68,1.38-3.06,3.06-3.06h.2c-1.66,0-3.02,1.36-3.02,3.02v32.12c0,1.66,1.36,3.02,3.02,3.02h31.92c1.66,0,3.02-1.36,3.02-3.02v-32.12c0-1.66-1.36-3.02-3.02-3.02h.2c1.68,0,3.06,1.38,3.06,3.06v32.32c0,1.68-1.38,3.06-3.06,3.06h0Z"/>
+    <path class="cls-6" d="M28.32,43.38h3.98c1.68,0,3.06,1.38,3.06,3.06v.27c0,1.81-1.48,3.29-3.29,3.29h-3.74v-6.62h0ZM24.29,40.28h9.26c3.21,0,5.84,2.63,5.84,5.84v.51c0,3.46-2.83,6.29-6.29,6.29h-4.82v6.84h-3.99v-19.48Z"/>
+  </g>
+</svg>

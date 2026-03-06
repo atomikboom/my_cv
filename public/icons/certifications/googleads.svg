@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Livello_1" data-name="Livello 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #34aa53;
+      }
+
+      .cls-2 {
+        fill: #fabd09;
+      }
+
+      .cls-3 {
+        fill: #4a8bca;
+      }
+    </style>
+  </defs>
+  <rect class="cls-2" x="24.65" y="12.25" width="25.42" height="75.69" rx="8.68" ry="8.68" transform="translate(30.05 -11.97) rotate(30)"/>
+  <rect class="cls-3" x="49.92" y="12.06" width="25.42" height="75.69" rx="8.68" ry="8.68" transform="translate(-16.56 38) rotate(-30)"/>
+  <circle class="cls-1" cx="24.97" cy="71.67" r="12.89"/>
+</svg>
